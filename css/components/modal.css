@@ -1,0 +1,148 @@
+/* =============================================
+   NewsHub — Modal Component (Bootstrap Override)
+   ============================================= */
+
+/* ─── Modal Backdrop ─── */
+.modal-backdrop {
+  background-color: rgba(10, 10, 26, 0.7);
+}
+
+.modal-backdrop.show {
+  opacity: 1;
+}
+
+/* ─── Modal Content ─── */
+.modal-content {
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-elevated);
+  color: var(--text-primary);
+  animation: modalSlideIn 0.35s ease;
+}
+
+@keyframes modalSlideIn {
+  from {
+    opacity: 0;
+    transform: translateY(-20px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* ─── Modal Header ─── */
+.modal-header {
+  border-bottom: 1px solid var(--border-subtle);
+  padding: 1.25rem 1.5rem;
+}
+
+.modal-title {
+  color: var(--text-primary);
+  font-weight: 700;
+  font-size: 1.2rem;
+}
+
+/* ─── Modal Body ─── */
+.modal-body {
+  padding: 1.5rem;
+  color: var(--text-secondary);
+}
+
+/* ─── Modal Footer ─── */
+.modal-footer {
+  border-top: 1px solid var(--border-subtle);
+  padding: 1rem 1.5rem;
+}
+
+/* ─── Close Button ─── */
+.modal .btn-close {
+  filter: invert(1) grayscale(100%) brightness(200%);
+  opacity: 0.6;
+  transition: opacity var(--transition-fast), transform var(--transition-fast);
+}
+
+.modal .btn-close:hover {
+  opacity: 1;
+  transform: rotate(90deg);
+}
+
+/* ─── Modal Buttons ─── */
+.modal .btn-primary {
+  background: var(--accent-gradient);
+  border: none;
+  font-weight: 500;
+  border-radius: var(--radius-sm);
+  transition: filter var(--transition-fast), transform var(--transition-fast);
+}
+
+.modal .btn-primary:hover {
+  filter: brightness(1.1);
+  transform: translateY(-1px);
+}
+
+.modal .btn-secondary {
+  background: var(--bg-card-hover);
+  border: 1px solid var(--border-color);
+  color: var(--text-secondary);
+  border-radius: var(--radius-sm);
+}
+
+.modal .btn-secondary:hover {
+  background: var(--bg-secondary);
+  color: var(--text-primary);
+  border-color: var(--border-color);
+}
+
+/* ─── Success Animation ─── */
+.success-icon {
+  width: 80px;
+  height: 80px;
+  margin: 0 auto 1.5rem;
+  border-radius: 50%;
+  background: rgba(16, 185, 129, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  animation: scaleIn 0.5s ease;
+  border: 2px solid rgba(16, 185, 129, 0.2);
+}
+
+.success-icon i {
+  font-size: 2rem;
+  color: var(--success);
+}
+
+@keyframes scaleIn {
+  0% {
+    transform: scale(0);
+    opacity: 0;
+  }
+  60% {
+    transform: scale(1.15);
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+/* ─── Error Icon ─── */
+.error-icon {
+  width: 80px;
+  height: 80px;
+  margin: 0 auto 1.5rem;
+  border-radius: 50%;
+  background: rgba(239, 68, 68, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  animation: scaleIn 0.5s ease;
+  border: 2px solid rgba(239, 68, 68, 0.2);
+}
+
+.error-icon i {
+  font-size: 2rem;
+  color: var(--error);
+}

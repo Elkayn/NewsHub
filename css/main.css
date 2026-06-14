@@ -1,0 +1,27 @@
+/* =============================================
+   NewsHub — Main CSS Aggregator
+   All modules imported here in dependency order
+   ============================================= */
+
+/* ─── Google Fonts ─── */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+/* ─── Design System ─── */
+@import "variables.css";
+@import "base.css";
+
+/* ─── Components ─── */
+@import "components/header.css";
+@import "components/footer.css";
+@import "components/card.css";
+@import "components/pagination.css";
+@import "components/modal.css";
+@import "components/loader.css";
+@import "components/search.css";
+@import "components/filters.css";
+@import "components/error.css";
+
+/* ─── Pages ─── */
+@import "pages/home.css";
+@import "pages/detail.css";
+@import "pages/add-entity.css";

@@ -1,0 +1,235 @@
+/* =============================================
+   NewsHub — Add Entity / Form Page
+   ============================================= */
+
+/* ─── Form Wrapper ─── */
+.add-form-wrapper {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 1rem 0;
+}
+
+/* ─── Form Card ─── */
+.add-form {
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: 2rem;
+  animation: fadeSlideIn 0.5s ease;
+  box-shadow: var(--shadow-card);
+}
+
+/* ─── Form Header ─── */
+.add-form__title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 0.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.add-form__title i {
+  background: var(--accent-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.add-form__subtitle {
+  color: var(--text-secondary);
+  margin-bottom: 2rem;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+/* ─── Form Labels ─── */
+.add-form .form-label {
+  color: var(--text-primary);
+  font-weight: 500;
+  font-size: 0.9rem;
+  margin-bottom: 0.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.add-form .form-label .required {
+  color: var(--error);
+  font-weight: 700;
+}
+
+/* ─── Form Inputs ─── */
+.add-form .form-control,
+.add-form .form-select {
+  background: var(--bg-input);
+  border: 1px solid var(--border-color);
+  color: var(--text-primary);
+  border-radius: var(--radius-md);
+  font-family: var(--font-family);
+  padding: 0.65rem 0.9rem;
+  font-size: 0.95rem;
+  transition: border-color var(--transition-normal),
+              box-shadow var(--transition-normal),
+              background var(--transition-normal);
+}
+
+.add-form .form-control::placeholder {
+  color: var(--text-muted);
+}
+
+.add-form .form-control:focus,
+.add-form .form-select:focus {
+  border-color: var(--accent-primary);
+  box-shadow: 0 0 0 3px rgba(124, 58, 237, 0.15);
+  background: var(--bg-card);
+  outline: none;
+}
+
+/* Textarea */
+.add-form textarea.form-control {
+  min-height: 120px;
+  resize: vertical;
+}
+
+/* ─── Validation ─── */
+.add-form .form-control.is-invalid {
+  border-color: var(--error);
+  box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.1);
+}
+
+.add-form .form-control.is-valid {
+  border-color: var(--success);
+  box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.1);
+}
+
+.add-form .invalid-feedback {
+  color: var(--error);
+  font-size: 0.85rem;
+  margin-top: 0.35rem;
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+.add-form .invalid-feedback i {
+  font-size: 0.75rem;
+}
+
+.add-form .valid-feedback {
+  color: var(--success);
+  font-size: 0.85rem;
+  margin-top: 0.35rem;
+}
+
+/* ─── Form Groups ─── */
+.add-form .form-group {
+  margin-bottom: 1.5rem;
+}
+
+/* ─── Submit Button ─── */
+.add-form .btn-submit {
+  width: 100%;
+  background: var(--accent-gradient);
+  border: none;
+  color: #ffffff;
+  padding: 0.75rem;
+  border-radius: var(--radius-md);
+  font-family: var(--font-family);
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  transition: filter var(--transition-fast),
+              transform var(--transition-fast),
+              box-shadow var(--transition-fast);
+}
+
+.add-form .btn-submit:hover {
+  filter: brightness(1.1);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 20px rgba(124, 58, 237, 0.3);
+}
+
+.add-form .btn-submit:active {
+  transform: translateY(0);
+  filter: brightness(0.95);
+}
+
+.add-form .btn-submit:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+  filter: none;
+}
+
+/* ─── Helper Text ─── */
+.add-form .form-text {
+  color: var(--text-muted);
+  font-size: 0.82rem;
+  margin-top: 0.35rem;
+}
+
+/* ─── File Upload Area ─── */
+.add-form .file-upload {
+  border: 2px dashed var(--border-color);
+  border-radius: var(--radius-md);
+  padding: 2rem;
+  text-align: center;
+  cursor: pointer;
+  transition: border-color var(--transition-normal),
+              background var(--transition-normal);
+  background: var(--bg-input);
+}
+
+.add-form .file-upload:hover {
+  border-color: var(--accent-primary);
+  background: rgba(124, 58, 237, 0.04);
+}
+
+.add-form .file-upload i {
+  font-size: 2rem;
+  color: var(--text-muted);
+  margin-bottom: 0.5rem;
+  display: block;
+}
+
+.add-form .file-upload span {
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+}
+
+/* ─── Divider ─── */
+.add-form__divider {
+  border: none;
+  border-top: 1px solid var(--border-subtle);
+  margin: 1.5rem 0;
+}
+
+/* ─── Page Entry Animation ─── */
+@keyframes fadeSlideIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ─── Responsive ─── */
+@media (max-width: 575.98px) {
+  .add-form {
+    padding: 1.25rem;
+    border-radius: var(--radius-md);
+  }
+
+  .add-form__title {
+    font-size: 1.25rem;
+  }
+}
